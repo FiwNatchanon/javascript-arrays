@@ -22,3 +22,5 @@ const employees = [
 ];
 
 // Start coding here
+updateEmployees.pop();
+console.log(employees);
