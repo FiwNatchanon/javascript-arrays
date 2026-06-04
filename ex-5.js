@@ -21,4 +21,6 @@ const employees = [
   },
 ];
 
-// Start coding here
+updateEmployees.pop(); //ผมไม่แน่ใจว่าโจทย์ต้องการให้ลบแบบนี้แล้วเจอ Error
+employees.pop(); //หรือให้ลบปกติแบบนี้ 
+console.log(employees)
